@@ -1,0 +1,19 @@
+[package]
+name = "fomo-launchpad"
+version.workspace = true
+edition.workspace = true
+publish = false
+
+[lib]
+crate-type = ["cdylib", "lib"]
+
+[dependencies]
+anchor-lang = "0.30"
+anchor-spl = "0.30"
+solana-program = "1.18"
+spl-token = "4.0"
+spl-associated-token-account = "3.0"
+
+[dev-dependencies]
+anchor-client = "0.30"
+solana-sdk = "1.18"

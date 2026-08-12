@@ -1,0 +1,74 @@
+# Rust
+/target/
+Cargo.lock
+**/*.rs.bk
+*.pdb
+
+# Anchor
+.anchor/
+.local/
+.env
+.env.local
+.env.*.local
+
+# Node
+node_modules/
+dist/
+.next/
+out/
+build/
+*.tsbuildinfo
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.iml
+.prettierignore
+
+# Dependencies
+pnpm-lock.yaml
+yarn.lock
+
+# Testing
+coverage/
+.nyc_output/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Keys & Secrets
+*-keypair.json
+*.pem
+*.key
+.env
+.env.local
+.env.*.local
+secrets/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build outputs
+dist/
+build/
+out/
+.next/
+.turbo/
+
+# IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# Temporary
+tmp/
+temp/
+*.tmp
