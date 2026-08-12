@@ -1,4 +1,7 @@
-# FOMO.fun 🚀
+# FOMO v2
+
+ <img width="2172" height="724" alt="ChatGPT Image 12 août 2026, 20_25_16" src="https://github.com/user-attachments/assets/fffce31b-9796-4a92-ba48-4ac6d350acd4" />
+
 
 A **community memecoin launchpad** built on Solana featuring:
 - **Zero launch fees** for creators
